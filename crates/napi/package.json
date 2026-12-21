@@ -49,12 +49,12 @@
     "version": "napi version"
   },
   "devDependencies": {
-    "@napi-rs/cli": "^3.11.1",
-    "@oxc-node/core": "^1.0.3",
-    "@types/node": "^22.20.7",
+    "@napi-rs/cli": "^3.12.0",
+    "@oxc-node/core": "^1.0.4",
+    "@types/node": "^22.20.8",
     "ava": "^8.6.0",
-    "oxlint": "^1.96.0",
-    "prettier": "^3.10.1",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "tinybench": "^6.2.5",
     "typescript": "^7.0.2"
   },
